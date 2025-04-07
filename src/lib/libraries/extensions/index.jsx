@@ -41,6 +41,11 @@ import ftduinoInsetIconURL from './ft/ftduino_small.png';
 import ftduinoConnectionIconURL from './ft/ftduino_small.png';
 import ftduinoConnectionSmallIconURL from './ft/ftduino_small.png';
 
+import rxIconURL from './ft/rx_big.png';
+import rxInsetIconURL from './ft/rx_small.png';
+import rxConnectionIconURL from './ft/rx_small.png';
+import rxConnectionSmallIconURL from './ft/rx_small.png';
+
 import musicIconURL from './music/music.png';
 import musicInsetIconURL from './music/music-small.svg';
 
@@ -323,6 +328,36 @@ export default [
                 defaultMessage="Connecting"
                 description="Message to help people connect to their fischertechnik."
                 id="gui.extension.ftduino.connectingMessage"
+            />
+        ),
+        helpLink: 'https://technika-karlsruhe.github.io/'
+    },
+    {
+        name: 'RX',
+        extensionId: 'rx',
+        collaborator: 'technika',
+        iconURL: rxIconURL,
+        insetIconURL: rxInsetIconURL,
+        description: (
+            <FormattedMessage
+                defaultMessage="Connect your projects with RX."
+                description="Description for the 'fischertechnik' extension"
+                id="gui.extension.rx.description"
+            />
+        ),
+        featured: true,
+        disabled: false,
+        bluetoothRequired: false,
+        internetConnectionRequired: false,
+        launchPeripheralConnectionFlow: false,
+        useAutoScan: false,
+        connectionIconURL: rxConnectionIconURL,
+        connectionSmallIconURL: rxConnectionSmallIconURL,
+        connectingMessage: (
+            <FormattedMessage
+                defaultMessage="Connecting"
+                description="Message to help people connect to their fischertechnik."
+                id="gui.extension.rx.connectingMessage"
             />
         ),
         helpLink: 'https://technika-karlsruhe.github.io/'
