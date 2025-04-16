@@ -154,7 +154,7 @@ export default [
     },
     {
         name: 'TXT',
-        extensionId: 'ftxt',
+        extensionId: 'txt',
         collaborator: 'technika',
         iconURL: txtIconURL,
         insetIconURL: txtInsetIconURL,
