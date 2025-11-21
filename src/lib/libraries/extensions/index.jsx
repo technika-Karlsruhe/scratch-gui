@@ -46,6 +46,11 @@ import rxInsetIconURL from './ft/rx_small.png';
 import rxConnectionIconURL from './ft/rx_small.png';
 import rxConnectionSmallIconURL from './ft/rx_small.png';
 
+import tfIconURL from './tf/TensorFlow_big.png';
+import tfInsetIconURL from './tf/TensorFlow_small.svg';
+import tfConnectionIconURL from './tf/TensorFlow_small.svg';
+import tfConnectionSmallIconURL from './tf/TensorFlow_small.svg';
+
 import musicIconURL from './music/music.png';
 import musicInsetIconURL from './music/music-small.svg';
 
@@ -358,6 +363,36 @@ export default [
                 defaultMessage="Connecting"
                 description="Message to help people connect to their fischertechnik."
                 id="gui.extension.rx.connectingMessage"
+            />
+        ),
+        helpLink: 'https://technika-karlsruhe.github.io/'
+    },
+    {
+        name: 'TensorFlow',
+        extensionId: 'tensorflow',
+        collaborator: 'technika',
+        iconURL: tfIconURL,
+        insetIconURL: tfInsetIconURL,
+        description: (
+            <FormattedMessage
+                defaultMessage="AI with TensorFlow and Teachable Machine."
+                description="Description for the 'TensorFlow' extension"
+                id="gui.extension.tf.description"
+            />
+        ),
+        featured: true,
+        disabled: false,
+        bluetoothRequired: false,
+        internetConnectionRequired: false,
+        launchPeripheralConnectionFlow: false,
+        useAutoScan: false,
+        connectionIconURL: tfConnectionIconURL,
+        connectionSmallIconURL: tfConnectionSmallIconURL,
+        connectingMessage: (
+            <FormattedMessage
+                defaultMessage="Connecting"
+                description="Message to help people connect to their fischertechnik."
+                id="gui.extension.tf.connectingMessage"
             />
         ),
         helpLink: 'https://technika-karlsruhe.github.io/'
