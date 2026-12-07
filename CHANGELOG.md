@@ -3,6 +3,62 @@
 All notable changes to this project will be documented in this file. See
 [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [5.3.0](https://github.com/scratchfoundation/scratch-gui/compare/v5.2.23...v5.3.0) (2026-04-03)
+
+
+### Features
+
+* **deps:** update dependency scratch-blocks to v1.3.0 ([b2af943](https://github.com/scratchfoundation/scratch-gui/commit/b2af943f33de5071f7d89c8984a160b58b13ee87))
+
+## [5.2.23](https://github.com/scratchfoundation/scratch-gui/compare/v5.2.22...v5.2.23) (2026-04-03)
+
+
+### Bug Fixes
+
+* **deps:** update dependency scratch-svg-renderer to v3.1.19 ([2e5aa85](https://github.com/scratchfoundation/scratch-gui/commit/2e5aa856c9e01b9fb484ab81062d89a63212027e))
+
+## [5.2.22](https://github.com/scratchfoundation/scratch-gui/compare/v5.2.21...v5.2.22) (2026-04-03)
+
+
+### Bug Fixes
+
+* **deps:** update dependency scratch-render to v2.2.84 ([4e7ae89](https://github.com/scratchfoundation/scratch-gui/commit/4e7ae89f22511ebf420809edd90ae2bc92fabe40))
+
+## [5.2.21](https://github.com/scratchfoundation/scratch-gui/compare/v5.2.20...v5.2.21) (2026-04-03)
+
+
+### Bug Fixes
+
+* **deps:** update dependency scratch-render-fonts to v1.0.252 ([b334edc](https://github.com/scratchfoundation/scratch-gui/commit/b334edcd5d67c39a1c8f7ea20b4084d689438c93))
+
+## [5.2.20](https://github.com/scratchfoundation/scratch-gui/compare/v5.2.19...v5.2.20) (2026-04-03)
+
+
+### Bug Fixes
+
+* **deps:** update dependency scratch-audio to v2.0.268 ([c3f8644](https://github.com/scratchfoundation/scratch-gui/commit/c3f8644504dbe8b1349f806a7acfd2142c6256e5))
+
+## [5.2.19](https://github.com/scratchfoundation/scratch-gui/compare/v5.2.18...v5.2.19) (2026-04-03)
+
+
+### Bug Fixes
+
+* **deps:** pin dependencies ([e444790](https://github.com/scratchfoundation/scratch-gui/commit/e4447900771591ff8ca68ec72c91387e9abc7e3f))
+
+## [5.2.18](https://github.com/scratchfoundation/scratch-gui/compare/v5.2.17...v5.2.18) (2026-03-03)
+
+
+### Bug Fixes
+
+* **deps:** update dependency scratch-webpack-configuration to v3.1.2 ([7662cf4](https://github.com/scratchfoundation/scratch-gui/commit/7662cf409d0993f22b85fc3821dc0e97c38757b9))
+
+## [5.2.17](https://github.com/scratchfoundation/scratch-gui/compare/v5.2.16...v5.2.17) (2026-01-22)
+
+
+### Bug Fixes
+
+* **deps:** update dependency scratch-webpack-configuration to v3.1.1 ([50cc944](https://github.com/scratchfoundation/scratch-gui/commit/50cc94432bc48f739208d82c1cf28613d56b2110))
+
 ## [5.2.16](https://github.com/scratchfoundation/scratch-gui/compare/v5.2.15...v5.2.16) (2025-11-18)
 
 
